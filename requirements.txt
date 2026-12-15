@@ -1,0 +1,31 @@
+# LLM / RAG
+langchain
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-pinecone
+groq
+pinecone
+sentence-transformers
+
+# PDF and image processing
+pymupdf
+pillow
+
+# Data handling
+pandas
+numpy
+tabulate
+
+# Environment variables
+python-dotenv
+
+
+# Environment variables
+python-dotenv
+
+# API and UI
+fastapi
+uvicorn
+streamlit
+requests
